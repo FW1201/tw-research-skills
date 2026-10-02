@@ -1,0 +1,19 @@
+{
+  "identified": 12,
+  "duplicates": 2,
+  "removed_other": 0,
+  "screened": 10,
+  "screened_excluded": 4,
+  "reports_sought": 6,
+  "reports_not_retrieved": 1,
+  "reports_assessed": 5,
+  "exclusion_reasons": {
+    "不符對象": 2
+  },
+  "included_reports": 3,
+  "report_study_ids": [
+    "S1",
+    "S1",
+    "S2"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "design": "independent",
+  "effect_size": 0.5,
+  "effect_basis": "僅示例的敏感度假設",
+  "alpha": 0.05,
+  "power": 0.8,
+  "attrition": 0.1
+}

@@ -1,0 +1,512 @@
+{
+  "version": "5.0.0",
+  "schema_version": 1,
+  "supported_hosts": [
+    "Codex",
+    "Claude Code"
+  ],
+  "skills": [
+    {
+      "name": "tw-research-writing-coach",
+      "version": "5.0.0",
+      "title": "學術寫作精修",
+      "purpose": "依原文與來源改善學術表達，保留意思、數值、限定語氣與作者立場。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-abstract-optimizer",
+      "version": "5.0.0",
+      "title": "摘要精修",
+      "purpose": "依目標期刊結構與字數精修中英文摘要，核對研究設計、數值、結果及限制。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-citation-checker",
+      "version": "5.0.0",
+      "title": "引用存在性查核",
+      "purpose": "核實學術引用的文獻存在性與 metadata 差異，保留查詢證據與受阻狀態。格式修改另處理。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/check_metadata.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-citation-proofer",
+      "version": "5.0.0",
+      "title": "引用格式校對",
+      "purpose": "將已提供或已核實的書目資訊按指定格式校對，標記缺項並保留姓名與原文。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-content-analysis",
+      "version": "5.0.0",
+      "title": "內容分析",
+      "purpose": "設計文本內容分析的編碼單位、類別與信度程序，從原始編碼矩陣計算適用指標。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/reliability.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-data-management",
+      "version": "5.0.0",
+      "title": "研究資料管理",
+      "purpose": "依實際資料流規劃存放、版本、去識別、同意與分享範圍，產出可執行資料管理計畫。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-dialectics",
+      "version": "5.0.0",
+      "title": "研究論證辯證",
+      "purpose": "分析研究論點的前提、推論、反例與競爭解釋，提出有定位的修訂方向。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-ethics-reviewer",
+      "version": "5.0.0",
+      "title": "研究倫理檢視",
+      "purpose": "依研究活動、資料與機構規則整理倫理風險、文件缺口與正式審查待確認事項。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-experiment-planner",
+      "version": "5.0.0",
+      "title": "實驗與樣本規劃",
+      "purpose": "依推論目標、分派單位、效果量依據與限制規劃實驗、檢定力及可重跑分派。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/power.py",
+        "scripts/randomize.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-grant-writer",
+      "version": "5.0.0",
+      "title": "研究補助計畫",
+      "purpose": "按指定機構及年度指南撰寫研究補助草稿，核對方法、預算、工作量與里程碑。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-grounded-dialogue",
+      "version": "5.0.0",
+      "title": "來源錨定研究對話",
+      "purpose": "用可追溯材料探討研究問題，區分來源、推論、反證與待查主張。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/validate_quotes.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-grounded-theory",
+      "version": "5.0.0",
+      "title": "紮根理論",
+      "purpose": "按選定紮根理論取向進行持續比較、memo、理論抽樣與類別關係建構。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/validate_quotes.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-hypothesis-generator",
+      "version": "5.0.0",
+      "title": "研究假說與問題",
+      "purpose": "從證據與缺口建立可檢驗假說或探索性問題，列操作定義與競爭解釋。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-journal-selector",
+      "version": "5.0.0",
+      "title": "期刊適配",
+      "purpose": "依稿件與當期期刊官方資訊比較投稿適配、索引、費用及政策，保留未知項。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-lit-review",
+      "version": "5.0.0",
+      "title": "文獻回顧",
+      "purpose": "依敘述性、系統性、範疇或快速回顧建立搜尋、篩選、證據矩陣與綜述。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-methodology-designer",
+      "version": "5.0.0",
+      "title": "研究方法設計",
+      "purpose": "依研究問題、認識論、抽樣、測量、資料結構與推論目標比較研究設計。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-proposal-diamond",
+      "version": "5.0.0",
+      "title": "雙菱形研究計畫",
+      "purpose": "從領域發散到研究問題收斂，再比較設計並形成可追溯研究計畫。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-qualitative-analyzer",
+      "version": "5.0.0",
+      "title": "質性資料分析",
+      "purpose": "按反身性主題、codebook 或 coding-reliability 取向分析逐字稿，保留引述與反例。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/validate_quotes.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-quality-gate",
+      "version": "5.0.0",
+      "title": "研究品質檢查",
+      "purpose": "以稿件定位與適用研究型別檢查缺陷，區分 blocking、warning、unknown 與已核對。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-rebuttal-writer",
+      "version": "5.0.0",
+      "title": "審稿回覆",
+      "purpose": "將每條審稿意見對應處理決定、實際修改、證據與稿件位置，產出逐點回覆。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-stat-consultant",
+      "version": "5.0.0",
+      "title": "統計分析顧問",
+      "purpose": "依設計與真實資料執行可靠統計模組，回報估計、區間、效果量與診斷限制。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/analyze.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-structure-advisor",
+      "version": "5.0.0",
+      "title": "論文章節架構",
+      "purpose": "依文章型別及目標指南安排問題、證據、方法與論證，核對章節彼此對應。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-submission-checklist",
+      "version": "5.0.0",
+      "title": "投稿前檢核",
+      "purpose": "按指定期刊指南與實際附件檢查投稿準備，區分阻塞、警示、未知與通過。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-synchronizer",
+      "version": "5.0.0",
+      "title": "研究者偏好設定",
+      "purpose": "建立或更新工作區研究偏好與專案情境，供研究技能按需讀取；不執行版本同步。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-taiwan-regulation",
+      "version": "5.0.0",
+      "title": "學位論文規範檢核",
+      "purpose": "依目標學校、學年度與官方指南核對學位論文格式與提交材料。",
+      "modes": [],
+      "entrypoints": [],
+      "required_resources": [
+        "references/common/workflow.md"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "tw-research-viz",
+      "version": "5.0.0",
+      "title": "研究圖表",
+      "purpose": "以真實資料生成 PRISMA、架構與統計圖，核對 records／reports／studies 與來源。",
+      "modes": [],
+      "entrypoints": [
+        "scripts/generate_framework.py",
+        "scripts/generate_prisma.py"
+      ],
+      "required_resources": [
+        "references/common/workflow.md",
+        "references/input-guide.md",
+        "examples/example.json"
+      ],
+      "output_formats": [
+        "markdown"
+      ],
+      "supported_hosts": [
+        "Codex",
+        "Claude Code"
+      ]
+    }
+  ]
+}

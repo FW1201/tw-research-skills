@@ -1,0 +1,14 @@
+{
+  "documents": {
+    "D1": "這是示例訪談原文。"
+  },
+  "quotes": [
+    {
+      "quote_id": "Q1",
+      "document_id": "D1",
+      "start": 0,
+      "end": 2,
+      "text": "這是"
+    }
+  ]
+}
